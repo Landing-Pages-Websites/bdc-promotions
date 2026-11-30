@@ -32,9 +32,9 @@ const sections: LegalSection[] = [
 ];
 
 const cookiePolicySchema = buildWebPageSchema({
-  name: "BDC Promotions Cookie Policy",
+  name: "Cookie Policy",
   description:
-    "Official cookie policy for BDC Promotions, explaining how cookies and similar technologies may be used and how to manage analytics preferences.",
+    "This page explains how cookies and similar technologies may be used and how to manage analytics preferences.",
   path: "/cookie-policy",
   inLanguage: "en-US",
 });
