@@ -57,6 +57,25 @@ const aboutSchema = {
   ],
 };
 
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "BDC Promotions",
+      item: "https://bdcpromotions.com/",
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "About",
+      item: "https://bdcpromotions.com/about/",
+    },
+  ],
+};
+
 export default function AboutPage(): ReactElement {
   return <div className={styles.surface}><InteriorPage path="/about" title="About BDC Promotions"
     intro="Automotive marketing focused on the path to the showroom. We help dealerships connect advertising, shopper conversations and appointment opportunities."
@@ -65,6 +84,7 @@ export default function AboutPage(): ReactElement {
     contactCopy="Bring your store’s priorities and the parts of your marketing or follow-up process that need support. Start a conversation about the right service mix."
     contactLabel="Contact BDC Promotions">
     <JsonLd data={aboutSchema} />
+    <JsonLd data={breadcrumbSchema} />
     <InteriorChapter id="dealership-focus" title="Built around dealership conversations">
       <div className={styles.identity}>
         <div><p>BDC Promotions, Inc. provides automotive marketing and customer engagement services for franchise and established independent dealerships.</p><a className={shared.textLink} href="https://www.linkedin.com/company/bdcpromotions">BDC Promotions on LinkedIn ↗</a></div>
