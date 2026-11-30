@@ -52,7 +52,12 @@ export default function PrivacyPolicyPage(): ReactElement {
   return (
     <>
       <JsonLd data={privacySchema} />
-      <LegalPageLayout title="Privacy Policy" path="/privacy-policy" sections={sections} />
+      <LegalPageLayout
+        title="Privacy Policy"
+        path="/privacy-policy"
+        intro="BDC Promotions, Inc. (BDC Promotions). This policy explains that we may collect information you choose to provide when you contact us, along with basic website usage and device information collected through analytics tools. It also explains how we use that information and how to ask a privacy question or make a privacy request. For questions about this policy or a privacy request, call BDC Promotions at 352-207-1074 or email Justin@BDC-Promotions.com."
+        sections={sections}
+      />
     </>
   );
 }
