@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactElement } from "react";
 
+import { JsonLd } from "@/components/schema/JsonLd";
 import { Chapter, Plate, RelatedLinks, ServicePage } from "@/components/signal-lane/ServicePage";
 import styles from "@/components/signal-lane/service-page.module.css";
 import { buildMetadata } from "@/lib/seo";
@@ -12,9 +13,34 @@ export const metadata: Metadata = buildMetadata({
   path: "/services/lead-nurturing-appointment-setting",
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bdcpromotions.com/#organization",
+      name: "BDC Promotions",
+      url: "https://bdcpromotions.com/",
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bdcpromotions.com/services/lead-nurturing-appointment-setting#service",
+      url: "https://bdcpromotions.com/services/lead-nurturing-appointment-setting",
+      name: "Lead nurturing & appointment setting for dealerships",
+      description: "Keep the conversation moving after a shopper responds. BDC staff and AI-supported tools support follow-up, prequalification and the path toward a dealership appointment with a scheduled day and time.",
+      serviceType: "Lead nurturing & appointment setting for dealerships",
+      provider: {
+        "@id": "https://bdcpromotions.com/#organization",
+      },
+    },
+  ],
+};
+
 export default function LeadNurturingPage(): ReactElement {
   return (
-    <ServicePage
+    <>
+      <JsonLd data={serviceSchema} />
+      <ServicePage
       visual={<Plate file="hero-used-car-event" width={1086} height={1448} alt="Historical used-car sales event creative with a vehicle lineup and voucher message" max={380} eager />}
       title="Lead nurturing & appointment setting for dealerships"
       intro="Keep the conversation moving after a shopper responds. BDC staff and AI-supported tools support follow-up, prequalification and the path toward a dealership appointment with a scheduled day and time."
@@ -71,6 +97,7 @@ export default function LeadNurturingPage(): ReactElement {
         { href: "/process", label: "Process" },
         { href: "/pricing", label: "Service Options" },
       ]} />
-    </ServicePage>
+      </ServicePage>
+    </>
   );
 }
