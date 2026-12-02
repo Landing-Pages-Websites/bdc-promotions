@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactElement } from "react";
 
+import { JsonLd } from "@/components/schema/JsonLd";
 import { Chapter, Plate, RelatedLinks, ServicePage } from "@/components/signal-lane/ServicePage";
 import styles from "@/components/signal-lane/service-page.module.css";
 import { buildMetadata } from "@/lib/seo";
@@ -12,9 +13,35 @@ export const metadata: Metadata = buildMetadata({
   path: "/services/lead-generation",
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://bdcpromotions.com/services/lead-generation#service",
+      url: "https://bdcpromotions.com/services/lead-generation",
+      name: "Lead generation focused on dealership opportunities",
+      description: "Connect automotive creative with campaign optimization. BDC Promotions builds social campaigns and promotions designed to increase visibility, generate traffic and encourage shoppers to respond.",
+      serviceType: "Automotive Dealership Lead Generation",
+      provider: {
+        "@id": "https://bdcpromotions.com/#organization",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bdcpromotions.com/#organization",
+      name: "BDC Promotions",
+      url: "https://bdcpromotions.com/",
+      telephone: "(352) 207-1074",
+    },
+  ],
+};
+
 export default function LeadGenerationPage(): ReactElement {
   return (
-    <ServicePage
+    <>
+      <JsonLd data={serviceSchema} />
+      <ServicePage
       visual={<Plate file="growth-repo-sale" width={1080} height={1080} alt="Historical repossession-sale static ad with three vehicles and original offer copy" max={420} eager />}
       title="Lead generation focused on dealership opportunities"
       intro="Connect automotive creative with campaign optimization. BDC Promotions builds social campaigns and promotions designed to increase visibility, generate traffic and encourage shoppers to respond."
@@ -81,6 +108,7 @@ export default function LeadGenerationPage(): ReactElement {
         { href: "/process", label: "Process" },
         { href: "/pricing", label: "Service Options" },
       ]} />
-    </ServicePage>
+      </ServicePage>
+    </>
   );
 }
