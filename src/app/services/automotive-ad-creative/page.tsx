@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactElement } from "react";
 
+import { JsonLd } from "@/components/schema/JsonLd";
 import { Chapter, Plate, RelatedLinks, ServicePage } from "@/components/signal-lane/ServicePage";
 import styles from "@/components/signal-lane/service-page.module.css";
 import { buildMetadata } from "@/lib/seo";
@@ -12,9 +13,79 @@ export const metadata: Metadata = buildMetadata({
   path: "/services/automotive-ad-creative",
 });
 
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://bdcpromotions.com/services/automotive-ad-creative#service",
+      name: "Automotive ad creative that starts the conversation",
+      serviceType: "Automotive ad creative",
+      description: "Give shoppers a reason to respond. BDC Promotions creates static, event, inventory and video advertising around your dealership’s vehicles, offers and campaign priorities.",
+      url: "https://bdcpromotions.com/services/automotive-ad-creative",
+      provider: {
+        "@id": "https://bdcpromotions.com/#organization",
+        "@type": "Organization",
+        name: "BDC Promotions",
+        url: "https://bdcpromotions.com/",
+      },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bdcpromotions.com/services/automotive-ad-creative#faq",
+      name: "Questions dealerships ask before choosing creative",
+      url: "https://bdcpromotions.com/services/automotive-ad-creative",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What does an automotive digital marketing company do with dealership ad creative?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "An automotive digital marketing company can help connect a dealership’s campaign goal to the message shoppers see. BDC Promotions shapes static, event, inventory and video creative around the vehicles, offers or events your dealership wants to promote, then discusses how the creative fits the campaign.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can we choose only the creative support we need?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Start with the format or production support that fits the campaign, such as static creative, event ads and videos, inventory creative, or video creation and editing. Discuss campaign execution, optimization and shopper follow-up separately so the scope matches your dealership.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What types of automotive ad creative can BDC Promotions create?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "BDC Promotions works with static and new-car lead-gen ads, event ads and event videos, inventory creative, and video creation and editing. The right format depends on the message, vehicles, offer, event, footage and story available.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What do you need from our dealership before creative work starts?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Bring the vehicles, offers or event you want to promote; the static or video formats you are considering; and existing footage, creative and approved stories. During consultation, confirm the production scope, timing and revision needs.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does approval work before launch?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Review the offer, details, format and call to action before the creative is used. That review keeps the campaign message aligned with your dealership’s priorities.",
+          },
+        },
+      ],
+    },
+  ],
+};
+
 export default function AutomotiveAdCreativePage(): ReactElement {
   return (
-    <ServicePage
+    <>
+      <JsonLd data={serviceSchema} />
+      <ServicePage
       visual={<Plate file="work-luxury-campaign" width={1122} height={1402} alt="Historical luxury automotive campaign artwork with a dealership and three vehicles" max={400} eager />}
       title="Automotive ad creative that starts the conversation"
       intro="Give shoppers a reason to respond. BDC Promotions creates static, event, inventory and video advertising around your dealership’s vehicles, offers and campaign priorities."
@@ -111,6 +182,7 @@ export default function AutomotiveAdCreativePage(): ReactElement {
         { href: "/blog/car-dealership-marketing-agency", label: "Choosing a dealership marketing agency" },
         { href: "/process", label: "Process" },
       ]} />
-    </ServicePage>
+      </ServicePage>
+    </>
   );
 }
