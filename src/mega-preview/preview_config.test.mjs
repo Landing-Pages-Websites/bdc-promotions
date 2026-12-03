@@ -152,3 +152,42 @@ describe("withMegaPreview framing-header removal", () => {
     assert.deepEqual(await withMegaPreview(config, { NODE_ENV: "development" }).headers(), input);
   });
 });
+
+describe("withMegaPreview redirects()", () => {
+  const redirect = (destination) => ({ source: "/contact", destination, permanent: false });
+  const previewRedirects = async (redirects) => withMegaPreview({ redirects }, PREVIEW_ENV).redirects();
+
+  for (const [name, destination, kept] of [
+    ["an https live-domain redirect", "https://www.example.com/contact", false],
+    ["an http redirect", "http://example.com/", false],
+    ["an upper-case scheme", "HTTPS://example.com/", false],
+    ["a protocol-relative redirect", "//example.com/contact", false],
+    ["a path redirect", "/contact-us", true],
+    ["a path redirect with a query", "/contact-us?x=https://example.com", true],
+    ["a relative-looking path that merely contains a URL", "/out/https://example.com", true],
+  ]) {
+    it(`${kept ? "keeps" : "drops"} ${name} in preview mode`, async () => {
+      const rules = [redirect(destination)];
+      assert.deepEqual(await previewRedirects(async () => rules), kept ? rules : []);
+    });
+  }
+
+  it("filters sync redirects() and keeps the order of what stays", async () => {
+    const stays = [redirect("/a"), redirect("/b")];
+    assert.deepEqual(await previewRedirects(() => [stays[0], redirect("https://example.com"), stays[1]]), stays);
+  });
+
+  it("does not add a redirects() the site did not have", () => {
+    assert.equal("redirects" in withMegaPreview({}, PREVIEW_ENV), false);
+  });
+
+  it("leaves external redirects alone outside preview mode", async () => {
+    const rules = [redirect("https://example.com")];
+    assert.deepEqual(await withMegaPreview({ redirects: async () => rules }, { NODE_ENV: "production" }).redirects(), rules);
+  });
+
+  it("drops protocol-relative rewrites too", async () => {
+    const rewrites = [{ source: "/x", destination: "//example.com/x" }, { source: "/y", destination: "/z" }];
+    assert.deepEqual(await withMegaPreview({ rewrites: async () => rewrites }, PREVIEW_ENV).rewrites(), [rewrites[1]]);
+  });
+});

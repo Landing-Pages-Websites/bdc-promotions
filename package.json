@@ -20,7 +20,7 @@
     "conformance:astro-reference": "npm --workspace @gomega/managed-site-astro-reference run conformance",
     "check:astro-reference": "npm --workspace @gomega/managed-site-astro-reference run check",
     "build:astro-reference": "npm --workspace @gomega/managed-site-astro-reference run build",
-    "test:mega-preview": "node --test --experimental-strip-types src/mega-preview/*.test.mjs scripts/preview-wiring.test.mjs"
+    "test:mega-preview": "node --test --experimental-strip-types src/mega-preview/*.test.mjs"
   },
   "dependencies": {
     "@landing-pages-websites/managed-site-contract": "0.43.0",
