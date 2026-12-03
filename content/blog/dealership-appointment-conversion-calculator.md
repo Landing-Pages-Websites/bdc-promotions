@@ -1,5 +1,5 @@
 ---
-id: item_01kb7p4x2w5c9m3n8r6t0v4gq
+id: item_01kbb7p4x2w5c9m3n8r6t0v4g0
 title: 'Dealership Appointment Conversion Calculator: Measure Funnel Performance'
 slug: dealership-appointment-conversion-calculator
 description: Calculate lead-to-appointment conversion, define reliable counts, and find where dealership prospects leave the funnel with a practical review process.
