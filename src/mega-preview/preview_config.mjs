@@ -10,7 +10,8 @@ export const MEGA_PREVIEW_HEADERS = Object.freeze([
 const DEV_ORIGIN = "*.megabuild.ai";
 const CSP_HEADERS = new Set(["content-security-policy", "content-security-policy-report-only"]);
 const FRAMING_DIRECTIVE = "frame-ancestors";
-const EXTERNAL = /^https?:\/\//iu;
+// A destination that leaves the site: absolute, or protocol-relative.
+const EXTERNAL = /^(?:https?:)?\/\//iu;
 
 /** A CSP value is a comma-separated policy list of `;`-separated directives; keep every directive but frame-ancestors. */
 function withoutFrameAncestors(csp) {
@@ -43,6 +44,9 @@ function withoutExternalRewrites(rewrites) {
   return { beforeFiles: keep(rewrites.beforeFiles), afterFiles: keep(rewrites.afterFiles), fallback: keep(rewrites.fallback) };
 }
 
+/** A redirect that sends the framed preview to another origin would leave the editor, so it is dropped like an external rewrite. */
+const withoutExternalRedirects = (redirects) => redirects.filter((rule) => !EXTERNAL.test(rule.destination));
+
 function previewOverrides(config) {
   return {
     async headers() {
@@ -52,6 +56,7 @@ function previewOverrides(config) {
     async rewrites() {
       return config.rewrites ? withoutExternalRewrites(await config.rewrites()) : [];
     },
+    ...(config.redirects ? { async redirects() { return withoutExternalRedirects(await config.redirects()); } } : {}),
   };
 }
 
