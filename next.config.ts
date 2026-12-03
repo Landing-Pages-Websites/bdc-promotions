@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import { megaArticleImageRemotePatterns } from "./src/lib/blog-images";
 import { redirectMap } from "./src/lib/redirects";
+import { withMegaPreview } from "./src/mega-preview/preview_config.mjs";
 
 const POSTHOG_HOST =
   process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "https://us.i.posthog.com";
@@ -62,4 +63,4 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
 };
 
-export default nextConfig;
+export default withMegaPreview(nextConfig);
