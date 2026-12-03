@@ -11,6 +11,7 @@ import { PrimaryRouteOnly } from "@/components/analytics/PrimaryRouteOnly";
 import { ConsentBanner } from "@/components/consent/ConsentBanner";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
+import { megaPreviewNavScript } from "@/mega-preview/preview_nav.mjs";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -31,12 +32,14 @@ export default function RootLayout({
 }: Readonly<{
   children: ReactNode;
 }>): ReactElement {
+  const navScript = megaPreviewNavScript();
   return (
     <html
       lang={siteConfig.locale}
       className={`${manrope.variable} ${barlowCondensed.variable} h-full antialiased`}
     >
       <head>
+        {navScript ? <script dangerouslySetInnerHTML={{ __html: navScript }} /> : null}
         {/* Primary-site review bridge — not loaded on the isolated LP (/lp). */}
         <PrimaryRouteOnly>
           <GomegaReviewBridge />
