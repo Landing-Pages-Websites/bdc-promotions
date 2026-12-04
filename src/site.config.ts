@@ -1,9 +1,4 @@
 import siteContent from "./content/site.json";
-import {
-  LP_CUSTOMER_ID,
-  LP_SITE_ID,
-  LP_SITE_KEY,
-} from "./components/lp/constants";
 
 /**
  * Layer 2 — site configuration.
@@ -90,6 +85,8 @@ export interface SiteConfig {
    * distinguishes website leads from ad/LP leads in Keystone.
    */
   sourceProvider: string;
+  /** Primary rendered form identities, shared by Home and /contact. */
+  formKeys: readonly string[];
   /**
    * Whether the lead form offers file attachments.
    *
@@ -162,13 +159,11 @@ export const siteConfig: SiteConfig = {
     },
   ],
   ogImagePath: "/og-image.png",
-  // Reuse the repository's provisioned BDC Promotions MEGA identity. The
-  // homepage keeps its own sourceProvider below so website enquiries remain
-  // distinguishable from paid-LP leads.
-  megaCustomerId: LP_CUSTOMER_ID,
-  megaSiteId: LP_SITE_ID,
-  megaSiteKey: LP_SITE_KEY,
+  megaCustomerId: "9951b3b9-96d6-4185-a938-f509cd50ae67",
+  megaSiteId: "9cff942f-798a-445d-a7d0-5b6430258ed3",
+  megaSiteKey: "n6m963a6p4t51lia",
   sourceProvider: "website-bdc-promotions",
+  formKeys: ["contact-form"],
   uploadsEnabled: false,
   budgetQualifier: null,
   thankYouPath: "/thank-you",

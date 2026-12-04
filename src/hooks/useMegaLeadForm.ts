@@ -17,6 +17,8 @@ import {
   parseSignedUploads,
   uploadSignedFiles,
 } from "@/lib/leadUploads";
+import { clientVerificationRoute } from "@/lib/captcha/client-route";
+import { solveLeadProof } from "@/lib/captcha/leadProofClient";
 
 export {
   EMAIL_PATTERN,
@@ -164,10 +166,12 @@ export const useMegaLeadForm = (): UseMegaLeadFormReturn => {
       // Attachments need a challenge of their own, supplied only when the form
       // could obtain a second token, and a binding to this submission's token.
       // Without either the files are skipped rather than the submission risked.
-      const submitToken =
-        typeof formData.turnstileToken === "string"
-          ? formData.turnstileToken
-          : null;
+      // Both wire names, because this hook ships to sites whose forms still
+      // send the legacy one. Reading only the canonical name would compute no
+      // binding there, and every attachment would be dropped silently while the
+      // lead itself still sent.
+      const rawToken = formData.captchaToken ?? formData.turnstileToken;
+      const submitToken = typeof rawToken === "string" ? rawToken : null;
       const binding =
         files.length > 0 && signingToken !== null && submitToken !== null
           ? await submissionBinding(submitToken)
@@ -177,11 +181,8 @@ export const useMegaLeadForm = (): UseMegaLeadFormReturn => {
           ? await uploadAttachments(files, signingToken, binding)
           : NO_ATTACHMENTS;
 
-      const response = await fetch("/api/lead", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          ...formData,
+      const body: Record<string, unknown> = {
+        ...formData,
           ...(claim.capability !== null
             ? {
                 uploadKeys: claim.keys,
@@ -189,8 +190,22 @@ export const useMegaLeadForm = (): UseMegaLeadFormReturn => {
                 uploadCapability: claim.capability,
               }
             : {}),
-          context: captureLeadContext(),
-        }),
+        context: captureLeadContext(),
+      };
+      // reCAPTCHA deployments also carry the first-party proof-of-work, solved
+      // over this exact body, so a lead reCAPTCHA cannot vouch for (blocked
+      // script, BROWSER_ERROR, low score) is delivered rather than dropped,
+      // and a captured request cannot be replayed with its routing or
+      // attribution changed. Turnstile deployments are untouched.
+      const proof =
+        clientVerificationRoute() === "recaptcha"
+          ? await solveLeadProof(body)
+          : null;
+
+      const response = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...body, ...(proof ?? {}) }),
       });
 
       if (!response.ok) {
