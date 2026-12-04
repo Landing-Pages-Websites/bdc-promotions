@@ -2,14 +2,15 @@
   "status": "no_blog_confirmed",
   "old_site_url": null,
   "content_dir": "content/blog",
-  "generated_at": "2026-12-04T02:50:54.272710+00:00",
-  "posts_found": 61,
+  "generated_at": "2026-12-04T12:37:27.895381+00:00",
+  "posts_found": 62,
   "posts_migrated": 0,
   "posts_with_item_id": 0,
   "notes": [
     "Already-live origin guard: bdcpromotions.com already serves this MEGA build. These 61 existing authored posts are not an outgoing-site migration. No outgoing blog count or URLs are asserted; no live-site migration was run.",
     "Board repair closed (fixed_skill), task 8858d0f5-766b-4da1-9581-7927171057b1, 2026-12-04T02:46:51Z; skill PR https://github.com/zleague/mega-clawhub/pull/8365, merged fc68880908e860637bf3e3f9d12a7b18e80a3806: minted fresh IDs with blogmig.stableid.mint_item_id for exactly 22 malformed item_ values that failed PATTERN. Preserved all 37 valid item_ IDs and both native UUID IDs, including their inventory entries. All 61 posts now carry unique valid identities (59 item_ and 2 native UUIDs).",
-    "posts_found counts all 61 authored entries. posts_migrated and posts_with_item_id remain 0 because authored posts are excluded from migration counts."
+    "posts_found counts all 62 authored entries. posts_migrated and posts_with_item_id remain 0 because authored posts are excluded from migration counts.",
+    "2026-12-04 staging preservation round: restored newly published automotive-digital-marketing-companies from its canonical MEGA article record/export (native UUID 7496d47c-1d12-4a48-96a1-6981d965887a). Preserved the existing Git-CMS publisher item_j9qt9fd661t4zm49g5w6ng6e88 as publisher_item_id provenance, the byte-identical published HTML body/media/title and the exact publication timestamp. All 62 entries are authored, not an outgoing-site migration; migration-derived counts remain 0."
   ],
   "posts": [
     {
@@ -155,6 +156,16 @@
       "target": "/blog/automotive-dealership-technology",
       "status": "authored",
       "item_id": "item_qmqamvqf202cgds96vxdabpnsg"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Digital Marketing Companies",
+      "new_slug": "automotive-digital-marketing-companies",
+      "target": "/blog/automotive-digital-marketing-companies",
+      "status": "authored",
+      "native_id": "7496d47c-1d12-4a48-96a1-6981d965887a",
+      "publisher_item_id": "item_j9qt9fd661t4zm49g5w6ng6e88",
+      "published_at": "2026-12-04T10:35:13.548Z"
     },
     {
       "old_url": null,
