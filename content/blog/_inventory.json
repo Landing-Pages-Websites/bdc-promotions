@@ -2,13 +2,14 @@
   "status": "no_blog_confirmed",
   "old_site_url": null,
   "content_dir": "content/blog",
-  "generated_at": "2026-12-04T01:58:26.119169+00:00",
+  "generated_at": "2026-12-04T02:50:54.272710+00:00",
   "posts_found": 61,
   "posts_migrated": 0,
   "posts_with_item_id": 0,
   "notes": [
-    "Already-live origin guard: bdcpromotions.com already serves this MEGA build. These are existing authored posts, not an outgoing-site migration. No outgoing blog count or URLs are asserted; existing post identities are preserved.",
-    "Existing item IDs rejected by the current canonical stable-ID schema are preserved byte-for-byte in post frontmatter and identified in entry reasons; they are not asserted as schema-valid item_id values."
+    "Already-live origin guard: bdcpromotions.com already serves this MEGA build. These 61 existing authored posts are not an outgoing-site migration. No outgoing blog count or URLs are asserted; no live-site migration was run.",
+    "Board repair closed (fixed_skill), task 8858d0f5-766b-4da1-9581-7927171057b1, 2026-12-04T02:46:51Z; skill PR https://github.com/zleague/mega-clawhub/pull/8365, merged fc68880908e860637bf3e3f9d12a7b18e80a3806: minted fresh IDs with blogmig.stableid.mint_item_id for exactly 22 malformed item_ values that failed PATTERN. Preserved all 37 valid item_ IDs and both native UUID IDs, including their inventory entries. All 61 posts now carry unique valid identities (59 item_ and 2 native UUIDs).",
+    "posts_found counts all 61 authored entries. posts_migrated and posts_with_item_id remain 0 because authored posts are excluded from migration counts."
   ],
   "posts": [
     {
@@ -33,8 +34,7 @@
       "new_slug": "automotive-dealership-ad-creative-testing",
       "target": "/blog/automotive-dealership-ad-creative-testing",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_0he6s94g4fspp8ch15y38s3xy1"
+      "item_id": "item_3ememyrjg0xd3swv1q02qjh6cm"
     },
     {
       "old_url": null,
@@ -42,8 +42,7 @@
       "new_slug": "automotive-dealership-bdc-lead-response-process",
       "target": "/blog/automotive-dealership-bdc-lead-response-process",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_g11rx6039ewwftrz2sk8mjn4ph"
+      "item_id": "item_61x0naaf67qtakkj4c1a24znxm"
     },
     {
       "old_url": null,
@@ -67,8 +66,7 @@
       "new_slug": "automotive-dealership-customer-retention",
       "target": "/blog/automotive-dealership-customer-retention",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_hpwf815ky104se1xr5qpz0ps63"
+      "item_id": "item_gjmw1ey6d90mfthj2mzadqrgz0"
     },
     {
       "old_url": null,
@@ -132,8 +130,7 @@
       "new_slug": "automotive-dealership-marketing-plan-template",
       "target": "/blog/automotive-dealership-marketing-plan-template",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_9gr2vz28v7dx45e6sxzhej19mz"
+      "item_id": "item_41mdgczxsqveb8bkfcknz1g7b4"
     },
     {
       "old_url": null,
@@ -149,8 +146,7 @@
       "new_slug": "automotive-dealership-technology-roi-2026",
       "target": "/blog/automotive-dealership-technology-roi-2026",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_an5303pm58kmprw0q16yjm27g"
+      "item_id": "item_9jrj50jd14hyt2a2dyp7fjjebc"
     },
     {
       "old_url": null,
@@ -158,8 +154,7 @@
       "new_slug": "automotive-dealership-technology",
       "target": "/blog/automotive-dealership-technology",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_n248t67dr4esa4c3m9wqc0cefz"
+      "item_id": "item_qmqamvqf202cgds96vxdabpnsg"
     },
     {
       "old_url": null,
@@ -175,8 +170,7 @@
       "new_slug": "automotive-marketing-agency-evaluation",
       "target": "/blog/automotive-marketing-agency-evaluation",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_7m3k9v4c2x8p1q6w5n0r4t8y3a"
+      "item_id": "item_n9ezc0b5aadafjg987jcgyfaa0"
     },
     {
       "old_url": null,
@@ -192,8 +186,7 @@
       "new_slug": "bdc-operations-automotive-dealerships",
       "target": "/blog/bdc-operations-automotive-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_rxkdyk4r9ydkbcgvj1402svnw"
+      "item_id": "item_5r4bg8jdcfsz7hsra0ckqyy46w"
     },
     {
       "old_url": null,
@@ -241,8 +234,7 @@
       "new_slug": "car-dealership-lead-cost-calculator",
       "target": "/blog/car-dealership-lead-cost-calculator",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_fvq8pbhxtt9frrnew3p5rznbrn"
+      "item_id": "item_gv99wgq2tc65hczwnghwcsjc10"
     },
     {
       "old_url": null,
@@ -314,8 +306,7 @@
       "new_slug": "dealership-lead-response-monitoring",
       "target": "/blog/dealership-lead-response-monitoring",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_73tbc7c87evetz3d6bwecttnm5"
+      "item_id": "item_xxfdrzjz2r53yh9zee85q1n7wg"
     },
     {
       "old_url": null,
@@ -331,8 +322,7 @@
       "new_slug": "dealership-messenger-lead-engagement",
       "target": "/blog/dealership-messenger-lead-engagement",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_7k3m9r2v8x5c1z6b4n0q7w3y9p"
+      "item_id": "item_cpgmkys7wgnzj7vqjx4w4htj5g"
     },
     {
       "old_url": null,
@@ -340,8 +330,7 @@
       "new_slug": "dealership-messenger-lead-workflow",
       "target": "/blog/dealership-messenger-lead-workflow",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_fc1q37w7zrqjyzst4kbjtv03r1"
+      "item_id": "item_wv60k9g0f71wqqp3zagcjetpfm"
     },
     {
       "old_url": null,
@@ -349,8 +338,7 @@
       "new_slug": "facebook-advertising-for-car-dealerships",
       "target": "/blog/facebook-advertising-for-car-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_7m4q9x2v6c1k8z3r5t0p7w2n9d"
+      "item_id": "item_nrpapazd5hfg81rqtn5vrg0yw8"
     },
     {
       "old_url": null,
@@ -366,8 +354,7 @@
       "new_slug": "google-ads-vs-facebook-ads-for-car-dealerships",
       "target": "/blog/google-ads-vs-facebook-ads-for-car-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_91143c696cad4b0ba394ac8502"
+      "item_id": "item_x10adcxkm9xdd1s0ryer9k6xk4"
     },
     {
       "old_url": null,
@@ -383,8 +370,7 @@
       "new_slug": "how-to-evaluate-a-bdc-agency-for-dealerships",
       "target": "/blog/how-to-evaluate-a-bdc-agency-for-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_v7zt2msk1zza5a9x5csfemv7gv"
+      "item_id": "item_hqmh43f87skkarvv781mgn3jh4"
     },
     {
       "old_url": null,
@@ -400,8 +386,7 @@
       "new_slug": "lead-generation-for-car-dealers",
       "target": "/blog/lead-generation-for-car-dealers",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_1DP29AFYN4Q9KHR6W7N1J8JTGJ"
+      "item_id": "item_km2vw9gty0d87mepdx549appjm"
     },
     {
       "old_url": null,
@@ -409,8 +394,7 @@
       "new_slug": "lead-response-optimization-automotive-dealerships",
       "target": "/blog/lead-response-optimization-automotive-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_5qg7m2r8v4z1c6x9k3t0n5w8y2"
+      "item_id": "item_zq7yvkfmx7wd9cmpk88wh9kepc"
     },
     {
       "old_url": null,
@@ -442,8 +426,7 @@
       "new_slug": "slow-lead-response-consequences-for-dealerships",
       "target": "/blog/slow-lead-response-consequences-for-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_01k6v7f7r4sh8m4fq6b1pc2v3d"
+      "item_id": "item_qk2q1s817qm9bvjpwcgxjgxb38"
     },
     {
       "old_url": null,
@@ -451,8 +434,7 @@
       "new_slug": "speed-to-lead-messenger-advertising-automotive-dealerships",
       "target": "/blog/speed-to-lead-messenger-advertising-automotive-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_3t5xrcj1g3deaqapxm2h7r8yr"
+      "item_id": "item_cbv9ee4p52216t1spqmyefnmk8"
     },
     {
       "old_url": null,
@@ -468,8 +450,7 @@
       "new_slug": "used-car-dealership-marketing",
       "target": "/blog/used-car-dealership-marketing",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_7k3m9q2v5x8z4c6b1n0p7r5t2"
+      "item_id": "item_69p00at8bm26s9sqesakamjmv4"
     },
     {
       "old_url": null,
@@ -485,8 +466,7 @@
       "new_slug": "what-is-a-bdc-for-automotive-dealerships",
       "target": "/blog/what-is-a-bdc-for-automotive-dealerships",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_MTJB2B6B8K6D0RRR667XTJGEEH"
+      "item_id": "item_qn1pywkrpc8v68vqdecwxrxb30"
     },
     {
       "old_url": null,
@@ -502,8 +482,7 @@
       "new_slug": "what-is-a-good-roi-for-marketing-spend",
       "target": "/blog/what-is-a-good-roi-for-marketing-spend",
       "status": "authored",
-      "item_id": null,
-      "reason": "Existing noncanonical item identity preserved in frontmatter: item_9Q7M2K4V8C1R6T3Y5P0N8D2H4W"
+      "item_id": "item_wnhe95m3cf1d82vrgy6pn88hyr"
     },
     {
       "old_url": null,

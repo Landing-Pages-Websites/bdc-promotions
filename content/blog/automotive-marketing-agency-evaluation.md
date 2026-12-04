@@ -1,5 +1,5 @@
 ---
-id: item_7m3k9v4c2x8p1q6w5n0r4t8y3a
+id: item_n9ezc0b5aadafjg987jcgyfaa0
 title: 'Automotive Marketing Agency Evaluation Guide'
 slug: automotive-marketing-agency-evaluation
 description: 'Learn how dealerships can evaluate an automotive marketing agency by connecting paid social, lead response, appointment generation, and measurable outcomes.'

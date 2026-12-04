@@ -1,5 +1,5 @@
 ---
-id: item_0he6s94g4fspp8ch15y38s3xy1
+id: item_3ememyrjg0xd3swv1q02qjh6cm
 title: 'Automotive Dealership Ad Creative Testing Framework'
 slug: automotive-dealership-ad-creative-testing
 description: 'Learn automotive dealership ad creative testing with a repeatable framework for hypotheses, audience controls, measurement, approvals, and campaign iteration.'
