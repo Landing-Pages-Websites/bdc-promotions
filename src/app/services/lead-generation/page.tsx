@@ -27,13 +27,6 @@ const serviceSchema = {
         "@id": "https://bdcpromotions.com/#organization",
       },
     },
-    {
-      "@type": "Organization",
-      "@id": "https://bdcpromotions.com/#organization",
-      name: "BDC Promotions",
-      url: "https://bdcpromotions.com/",
-      telephone: "(352) 207-1074",
-    },
   ],
 };
 

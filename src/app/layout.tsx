@@ -8,6 +8,8 @@ import { GomegaReviewBridge } from "@/components/analytics/GomegaReviewBridge";
 import { MegaSnippet } from "@/components/analytics/MegaSnippet";
 import { PostHogProvider } from "@/components/analytics/PostHogProvider";
 import { PrimaryRouteOnly } from "@/components/analytics/PrimaryRouteOnly";
+import { JsonLd } from "@/components/schema/JsonLd";
+import { buildBusinessSchema } from "@/components/schema/builders";
 import { ConsentBanner } from "@/components/consent/ConsentBanner";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
@@ -81,6 +83,8 @@ export default function RootLayout({
           double-count. This block is documentation only.
         */}
         <PrimaryRouteOnly>
+          {/* Brief 923608 seo.json-ld: one shared business entity on every primary route. */}
+          <JsonLd data={buildBusinessSchema()} />
           <ConsentBanner />
           <GoogleAnalytics />
           <MegaSnippet />
