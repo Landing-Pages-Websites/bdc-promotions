@@ -362,7 +362,9 @@ export function LeadForm({
         </div>
       )}
 
-      <CaptchaWidget ref={captchaRef} onReady={setCaptchaReady} />
+      <div className="empty:mt-2">
+        <CaptchaWidget ref={captchaRef} onReady={setCaptchaReady} />
+      </div>
       {submitError ? (
         <p
           role="alert"
