@@ -25,9 +25,6 @@ const serviceSchema = {
       url: "https://bdcpromotions.com/services/automotive-ad-creative",
       provider: {
         "@id": "https://bdcpromotions.com/#organization",
-        "@type": "Organization",
-        name: "BDC Promotions",
-        url: "https://bdcpromotions.com/",
       },
     },
     {

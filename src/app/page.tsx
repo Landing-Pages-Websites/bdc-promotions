@@ -6,7 +6,6 @@ import { faqs } from "@/components/signal-home/Close";
 import { SignalLane } from "@/components/signal-home/SignalLane";
 import { JsonLd } from "@/components/schema/JsonLd";
 import {
-  buildBusinessSchema,
   buildFaqSchema,
 } from "@/components/schema/builders";
 import { managedHome } from "@/content/managed-site";
@@ -30,7 +29,6 @@ export const metadata: Metadata = buildMetadata({
   },
 });
 
-const businessSchema = buildBusinessSchema(identity);
 const faqSchema = buildFaqSchema(
   faqs.map(([question, answer]) => ({
     question,
@@ -47,7 +45,6 @@ export default function HomePage(): ReactElement {
       className="contents"
       {...managedSitePageAttributesV1(managedHome.pageId)}
     >
-      <JsonLd data={businessSchema} />
       <JsonLd data={faqSchema} />
       <SignalLane />
     </div>

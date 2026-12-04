@@ -81,6 +81,7 @@ function businessSchemaBase(identity?: BusinessSchemaIdentity): SchemaObject {
   return {
     "@context": "https://schema.org",
     "@type": siteConfig.schemaType,
+    "@id": absoluteUrl("/#organization"),
     name: identity?.displayName ?? siteConfig.businessName,
     legalName: identity?.legalName ?? siteConfig.legalName,
     description: identity?.description ?? siteConfig.description,
@@ -101,7 +102,8 @@ function businessSchemaBase(identity?: BusinessSchemaIdentity): SchemaObject {
 /**
  * Organization or LocalBusiness schema (switches on siteConfig.schemaType),
  * with NAP (name/address/phone) supplied by structured managed content when
- * available and legacy config as a compatibility fallback. Render once on home.
+ * available and legacy config as a compatibility fallback. Render once in the
+ * primary layout (brief 923608 seo.json-ld).
  */
 export function buildBusinessSchema(
   identity?: BusinessSchemaIdentity,
