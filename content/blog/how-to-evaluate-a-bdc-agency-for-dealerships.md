@@ -1,5 +1,5 @@
 ---
-id: item_v7zt2msk1zza5a9x5csfemv7gv
+id: item_hqmh43f87skkarvv781mgn3jh4
 title: 'How to Evaluate a BDC Agency: What Dealerships Should Look For'
 metaTitle: 'How to Evaluate a BDC Agency for Your Dealership'
 description: "Compare BDC agencies by scope, proof, lead handling, reporting, and onboarding so you can choose a partner that fits your dealership's goals."

@@ -1,5 +1,5 @@
 ---
-id: item_fvq8pbhxtt9frrnew3p5rznbrn
+id: item_gv99wgq2tc65hczwnghwcsjc10
 title: 'Car Dealership Lead Cost Calculator: Formulas and Channel Comparisons'
 slug: car-dealership-lead-cost-calculator
 description: Build a dealership lead cost calculator with clear formulas, consistent cost rules, and a practical way to compare qualified leads and appointments.

@@ -1,5 +1,5 @@
 ---
-id: item_91143c696cad4b0ba394ac8502
+id: item_x10adcxkm9xdd1s0ryer9k6xk4
 title: 'Google Ads vs. Facebook Ads for Car Dealerships: Which Fits Your Goals?'
 slug: google-ads-vs-facebook-ads-for-car-dealerships
 description: 'Compare Google and Facebook ads for dealership goals, shopper intent, creative, lead quality, and appointments, then choose a practical channel mix.'

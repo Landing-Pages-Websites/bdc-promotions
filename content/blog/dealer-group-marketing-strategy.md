@@ -1,4 +1,5 @@
 ---
+id: item_t27s9yhvcz0rz6ds2cz0t6k2pg
 title: Dealer Group Marketing Strategy for Consistent Growth
 metaTitle: Dealer Group Marketing Strategy for Consistent Growth
 description: Build a dealer group marketing strategy that aligns shared standards, rooftop execution, lead response, reporting, and appointment generation.

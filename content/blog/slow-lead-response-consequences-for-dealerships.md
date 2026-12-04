@@ -1,5 +1,5 @@
 ---
-id: item_01k6v7f7r4sh8m4fq6b1pc2v3d
+id: item_qk2q1s817qm9bvjpwcgxjgxb38
 title: What Happens When Dealerships Respond to Leads Too Slowly? Slow Lead Response Consequences for Dealerships
 metaTitle: Slow Lead Response Consequences for Dealers
 description: See how delayed lead follow-up can weaken shopper conversations, appointments, and ad value—and how dealerships can measure and fix response gaps.

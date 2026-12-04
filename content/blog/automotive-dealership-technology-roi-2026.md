@@ -1,5 +1,5 @@
 ---
-id: item_an5303pm58kmprw0q16yjm27g
+id: item_9jrj50jd14hyt2a2dyp7fjjebc
 title: Automotive Dealership Technology ROI in 2026: How to Measure It
 slug: automotive-dealership-technology-roi-2026
 description: Measure automotive dealership technology ROI in 2026 with a practical framework for total cost, workflow gains, adoption, and business outcomes.

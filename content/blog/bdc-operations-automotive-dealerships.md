@@ -1,5 +1,5 @@
 ---
-id: item_rxkdyk4r9ydkbcgvj1402svnw
+id: item_5r4bg8jdcfsz7hsra0ckqyy46w
 title: 'Automotive Dealership BDC: The Complete Guide'
 description: Learn how automotive dealership BDC operations connect lead response, follow-up, appointments, staffing, technology, and measurable showroom opportunities.
 slug: bdc-operations-automotive-dealerships
