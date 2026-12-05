@@ -50,6 +50,13 @@ export default function HomePage(): ReactElement {
       <JsonLd data={businessSchema} />
       <JsonLd data={faqSchema} />
       <SignalLane />
+      <section data-mega-probe="20261205-2002e7">
+        <h2>MEGA capability check 20261205-2002e7</h2>
+        <p>
+          <a href="https://bdcpromotions.com/?mega-probe-link=20261205-2002e7">MEGA probe internal link</a>{" "}
+          <a href="https://bdcpromotions.com/?mega-probe-cta=20261205-2002e7">MEGA probe call to action</a>
+        </p>
+      </section>
     </div>
   );
 }
