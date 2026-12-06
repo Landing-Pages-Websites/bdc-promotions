@@ -1,5 +1,5 @@
 ---
-id: item_7k3m9q2v5x8z4c6b1n0p7r5t2
+id: item_69p00at8bm26s9sqesakamjmv4
 title: 'Used Car Dealership Marketing: A Practical Guide to More Qualified Opportunities'
 slug: used-car-dealership-marketing
 description: 'Build a practical used car dealership marketing plan that connects local audiences, paid social, fast lead response and appointments to useful measures.'

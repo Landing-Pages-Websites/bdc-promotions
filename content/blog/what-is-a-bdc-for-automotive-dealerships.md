@@ -1,5 +1,5 @@
 ---
-id: item_MTJB2B6B8K6D0RRR667XTJGEEH
+id: item_qn1pywkrpc8v68vqdecwxrxb30
 title: 'What Is a BDC for Automotive Dealerships? Guide'
 metaTitle: 'What Is a BDC for Automotive Dealerships? Guide'
 description: 'Learn what is a BDC for automotive dealerships, how the team works, and how to evaluate BDC processes, metrics, handoffs, and agency fit for your store.'

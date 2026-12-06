@@ -1,5 +1,5 @@
 ---
-id: item_9Q7M2K4V8C1R6T3Y5P0N8D2H4W
+id: item_wnhe95m3cf1d82vrgy6pn88hyr
 title: What Is a Good ROI for Dealership Marketing Spend?
 metaTitle: Good ROI for Dealership Marketing Spend
 metaDescription: Learn how dealerships can judge marketing ROI using margin, channel goals, lead quality, appointments, attribution, and a consistent measurement window.

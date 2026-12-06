@@ -15,20 +15,17 @@ import {
   isValidPhone,
   useMegaLeadForm,
 } from "@/hooks/useMegaLeadForm";
-import { HONEYPOT_FIELD_NAME } from "@/lib/leadValidation";
+import { DEFAULT_FORM_KEY, HONEYPOT_FIELD_NAME } from "@/lib/leadValidation";
 import { getPostHogClient } from "@/lib/posthog-client";
 import { siteConfig } from "@/site.config";
 import HoneypotField from "@/components/HoneypotField";
-import TurnstileWidget, {
-  type TurnstileHandle,
-} from "@/components/TurnstileWidget";
+import CaptchaWidget, { type CaptchaHandle } from "@/components/CaptchaWidget";
+import { clientVerificationRoute } from "@/lib/captcha/client-route";
 import {
   selectUploadableFiles,
   UPLOAD_ACCEPT_ATTRIBUTE,
   type UploadRejection,
 } from "@/lib/leadUploads";
-
-const SIGNING_TOKEN_TIMEOUT_MS = 6000;
 
 const defaultInputClasses =
   "w-full rounded-md border-2 border-neutral-300 bg-white px-3 py-2.5 text-sm text-neutral-900 dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-100";
@@ -88,7 +85,7 @@ export function LeadForm({
   const { submit } = useMegaLeadForm();
 
   const formRef = useRef<HTMLFormElement>(null);
-  const turnstileRef = useRef<TurnstileHandle>(null);
+  const captchaRef = useRef<CaptchaHandle>(null);
   // Synchronous duplicate-submit gate: React state is batched, so a
   // double-click in one tick would see submitting=false twice. A ref flips
   // immediately. Cleared in finally so a failed submit can be retried; a
@@ -97,7 +94,7 @@ export function LeadForm({
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
+  const [captchaReady, setCaptchaReady] = useState(false);
 
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
@@ -123,8 +120,7 @@ export function LeadForm({
     lastName.trim() !== "" &&
     isValidEmail(email) &&
     isValidPhone(phone) &&
-    budgetAnswered &&
-    Boolean(turnstileToken);
+    budgetAnswered;
 
   function handleClick(): void {
     if (
@@ -137,44 +133,13 @@ export function LeadForm({
       formRef.current?.reportValidity();
       return;
     }
-    if (!turnstileToken) {
+    if (!captchaReady) {
       setSubmitError(
         "Please wait a moment for the security check, then try again.",
       );
       return;
     }
     formRef.current?.requestSubmit();
-  }
-
-  // The submission's own token is never spent on an upload. Signing gets a
-  // second one, captured here so the widget's callback does not overwrite the
-  // first. If it does not arrive, attachments are skipped and the enquiry goes
-  // exactly as it would without them.
-  const signingTokenResolve = useRef<((token: string | null) => void) | null>(
-    null,
-  );
-
-  function handleTurnstileToken(token: string | null): void {
-    const waiting = signingTokenResolve.current;
-    if (waiting !== null && token !== null) {
-      signingTokenResolve.current = null;
-      waiting(token);
-      return;
-    }
-    setTurnstileToken(token);
-  }
-
-  function requestSigningToken(): Promise<string | null> {
-    return new Promise((resolve) => {
-      signingTokenResolve.current = resolve;
-      turnstileRef.current?.reset();
-      window.setTimeout(() => {
-        if (signingTokenResolve.current === resolve) {
-          signingTokenResolve.current = null;
-          resolve(null);
-        }
-      }, SIGNING_TOKEN_TIMEOUT_MS);
-    });
   }
 
   function handleSubmit(event: FormEvent<HTMLFormElement>): void {
@@ -198,13 +163,27 @@ export function LeadForm({
       email: email.trim(),
       phone: phone.trim(),
       [HONEYPOT_FIELD_NAME]: honeypotValue,
-      turnstileToken,
+      formKey: DEFAULT_FORM_KEY,
       ...(budgetQualifier === null ? {} : { budget }),
     };
     try {
+      // Invisible reCAPTCHA mints at submit time. A blocked widget still
+      // submits with the first-party proof supplied by useMegaLeadForm.
+      const captchaToken =
+        (await captchaRef.current?.getToken("lead_submit")) ?? null;
+      if (!captchaToken && clientVerificationRoute() !== "recaptcha") {
+        throw new Error("Security check unavailable.");
+      }
+      // Signing consumes a separate token, bound to the submission by hash.
       const signingToken =
-        attachments.length > 0 ? await requestSigningToken() : null;
-      const res = await submit(formData, attachments, signingToken);
+        attachments.length > 0
+          ? ((await captchaRef.current?.getToken("lead_upload")) ?? null)
+          : null;
+      const res = await submit(
+        { ...formData, captchaToken: captchaToken ?? "" },
+        attachments,
+        signingToken,
+      );
       // A 2xx with a body that isn't {ok:true} is still a dropped lead. Only a
       // confirmed success fires analytics and advances to the thank-you page.
       if (res?.ok !== true) {
@@ -222,8 +201,7 @@ export function LeadForm({
       // fire no analytics, and do not advance to the thank-you page.
       console.error("Form submission error:", error);
       setSubmitError(SUBMIT_ERROR_MESSAGE);
-      turnstileRef.current?.reset();
-      setTurnstileToken(null);
+      captchaRef.current?.reset();
     } finally {
       inFlightRef.current = false;
       setSubmitting(false);
@@ -236,7 +214,8 @@ export function LeadForm({
       method="post"
       action="/api/lead"
       onSubmit={handleSubmit}
-      data-lead-protection="turnstile"
+      data-lead-protection={clientVerificationRoute()}
+      data-mega-form={DEFAULT_FORM_KEY}
       className={`${
         homepageVariant
           ? "homepage-lead-form"
@@ -383,7 +362,9 @@ export function LeadForm({
         </div>
       )}
 
-      <TurnstileWidget ref={turnstileRef} onToken={handleTurnstileToken} />
+      <div className="empty:mt-2">
+        <CaptchaWidget ref={captchaRef} onReady={setCaptchaReady} />
+      </div>
       {submitError ? (
         <p
           role="alert"

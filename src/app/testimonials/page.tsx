@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { InteriorChapter, InteriorLinks, InteriorPage } from "@/components/signal-lane/InteriorPage";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/site.config";
+import transcripts from "@/content/testimonial-transcripts.json";
 import styles from "./testimonials.module.css";
 
 const description = "Watch Curt share his experience with BDC Promotions in this two-part customer testimonial.";
@@ -17,6 +18,8 @@ export default function TestimonialsPage() {
     contactLabel="Contact BDC Promotions">
     {labels.map((label, index) => {
       const media = siteConfig.testimonialVideos[index];
+      const transcript = transcripts.parts.find((part) => part.src === media.src);
+      if (!transcript) throw new Error(`Missing testimonial transcript for ${media.src}`);
       // non-breaking spaces keep "— Part 1" from starting a line on phones
       return <InteriorChapter key={label} id={`curt-part-${index + 1}`} title={label.replace(" — Part ", "\u00a0— Part\u00a0")}>
         <div className={styles.interview}>
@@ -26,6 +29,15 @@ export default function TestimonialsPage() {
           </video>
           <a className={styles.download} href={media.src} download>Download {label} (MP4)</a>
         </div>
+        <details className={styles.transcript} id={`curt-part-${index + 1}-transcript`}>
+          <summary>Read transcript — Part {index + 1}</summary>
+          <div className={styles.transcriptText}>
+            <p>{transcripts.note}</p>
+            {transcript.paragraphs.map(({ speaker, text }) => (
+              <p key={`${speaker}:${text}`}><strong>{speaker}:</strong> {text}</p>
+            ))}
+          </div>
+        </details>
       </InteriorChapter>;
     })}
     <InteriorLinks title="Explore the work behind the conversation" links={[{ href: "/process", label: "How the process works" }, { href: "/work", label: "Automotive advertising examples" }, { href: "/services/lead-nurturing-appointment-setting", label: "Lead nurturing & appointment setting" }, { href: "/services/automotive-ad-creative", label: "Automotive ad creative" }]} />

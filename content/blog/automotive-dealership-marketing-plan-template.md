@@ -1,5 +1,5 @@
 ---
-id: item_9gr2vz28v7dx45e6sxzhej19mz
+id: item_41mdgczxsqveb8bkfcknz1g7b4
 title: 'Car Dealership Marketing: A Practical Guide for Dealerships | Automotive Dealership Marketing Plan Template'
 metaTitle: 'Automotive Dealership Marketing Plan Template | BDC'
 metaDescription: 'Build an automotive dealership marketing plan template with clear goals, audience, channel roles, budgets, lead handling, and checks before launch.'

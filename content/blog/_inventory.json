@@ -1,0 +1,515 @@
+{
+  "status": "no_blog_confirmed",
+  "old_site_url": null,
+  "content_dir": "content/blog",
+  "generated_at": "2026-12-04T12:37:27.895381+00:00",
+  "posts_found": 62,
+  "posts_migrated": 0,
+  "posts_with_item_id": 0,
+  "notes": [
+    "Already-live origin guard: bdcpromotions.com already serves this MEGA build. These 61 existing authored posts are not an outgoing-site migration. No outgoing blog count or URLs are asserted; no live-site migration was run.",
+    "Board repair closed (fixed_skill), task 8858d0f5-766b-4da1-9581-7927171057b1, 2026-12-04T02:46:51Z; skill PR https://github.com/zleague/mega-clawhub/pull/8365, merged fc68880908e860637bf3e3f9d12a7b18e80a3806: minted fresh IDs with blogmig.stableid.mint_item_id for exactly 22 malformed item_ values that failed PATTERN. Preserved all 37 valid item_ IDs and both native UUID IDs, including their inventory entries. All 61 posts now carry unique valid identities (59 item_ and 2 native UUIDs).",
+    "posts_found counts all 62 authored entries. posts_migrated and posts_with_item_id remain 0 because authored posts are excluded from migration counts.",
+    "2026-12-04 staging preservation round: restored newly published automotive-digital-marketing-companies from its canonical MEGA article record/export (native UUID 7496d47c-1d12-4a48-96a1-6981d965887a). Preserved the existing Git-CMS publisher item_j9qt9fd661t4zm49g5w6ng6e88 as publisher_item_id provenance, the byte-identical published HTML body/media/title and the exact publication timestamp. All 62 entries are authored, not an outgoing-site migration; migration-derived counts remain 0."
+  ],
+  "posts": [
+    {
+      "old_url": null,
+      "title": "AI for Dealership Lead Management: Practical Uses",
+      "new_slug": "ai-for-dealership-lead-management",
+      "target": "/blog/ai-for-dealership-lead-management",
+      "status": "authored",
+      "item_id": "item_0gfjcye11s3dbey198cmhkz8zw"
+    },
+    {
+      "old_url": null,
+      "title": "Automating Service Appointment Scheduling in Dealerships",
+      "new_slug": "automating-service-appointment-scheduling-in-dealerships",
+      "target": "/blog/automating-service-appointment-scheduling-in-dealerships",
+      "status": "authored",
+      "item_id": "item_01k8t9z5q2m7v4c6b1n0p3r8xw"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Ad Creative Testing Framework",
+      "new_slug": "automotive-dealership-ad-creative-testing",
+      "target": "/blog/automotive-dealership-ad-creative-testing",
+      "status": "authored",
+      "item_id": "item_3ememyrjg0xd3swv1q02qjh6cm"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership BDC: Build a Faster Lead Response Process",
+      "new_slug": "automotive-dealership-bdc-lead-response-process",
+      "target": "/blog/automotive-dealership-bdc-lead-response-process",
+      "status": "authored",
+      "item_id": "item_61x0naaf67qtakkj4c1a24znxm"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership CRM Buyer Guide",
+      "new_slug": "automotive-dealership-crm-buyer-guide",
+      "target": "/blog/automotive-dealership-crm-buyer-guide",
+      "status": "authored",
+      "item_id": "item_7zhh6wkt6wchht0p2t7v8m5qmm"
+    },
+    {
+      "old_url": null,
+      "title": "Customer Loyalty vs. Retention for Automotive Dealerships",
+      "new_slug": "automotive-dealership-customer-loyalty-vs-retention",
+      "target": "/blog/automotive-dealership-customer-loyalty-vs-retention",
+      "status": "authored",
+      "item_id": "item_eewj9cegk14zz1z2ny6wkyshr4"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Customer Retention Guide",
+      "new_slug": "automotive-dealership-customer-retention",
+      "target": "/blog/automotive-dealership-customer-retention",
+      "status": "authored",
+      "item_id": "item_gjmw1ey6d90mfthj2mzadqrgz0"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Digital Marketing Audit",
+      "new_slug": "automotive-dealership-digital-marketing-audit",
+      "target": "/blog/automotive-dealership-digital-marketing-audit",
+      "status": "authored",
+      "item_id": "item_fng1zdfcx1hym3rhecp1x0pbgm"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Digital Marketing Trends for 2026",
+      "new_slug": "automotive-dealership-digital-marketing-trends",
+      "target": "/blog/automotive-dealership-digital-marketing-trends",
+      "status": "authored",
+      "item_id": "item_t1tfx3rf31q779jw78ss01a2jc"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Email Marketing: A Guide to Better Follow-Up",
+      "new_slug": "automotive-dealership-email-marketing",
+      "target": "/blog/automotive-dealership-email-marketing",
+      "status": "authored",
+      "item_id": "item_mphe1w2h5dg06ck6wdkh7cejqg"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Event Marketing: From Promotion to Showroom Follow-Up",
+      "new_slug": "automotive-dealership-event-marketing",
+      "target": "/blog/automotive-dealership-event-marketing",
+      "status": "authored",
+      "native_id": "d33dd0ce-0461-46cd-b496-d81dd143c2d7"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Inventory Management: Core Concepts and Marketing Coordination",
+      "new_slug": "automotive-dealership-inventory-management",
+      "target": "/blog/automotive-dealership-inventory-management",
+      "status": "authored",
+      "native_id": "b104980b-5e2d-4846-9f27-9914904bbad7"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Marketing Budget: How to Allocate Spend for Better Appointments",
+      "new_slug": "automotive-dealership-marketing-budget",
+      "target": "/blog/automotive-dealership-marketing-budget",
+      "status": "authored",
+      "item_id": "item_6m2r8v4k9x1c7z5t3p0n8q6w4g"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Marketing Decision Framework",
+      "new_slug": "automotive-dealership-marketing-decision-framework",
+      "target": "/blog/automotive-dealership-marketing-decision-framework",
+      "status": "authored",
+      "item_id": "item_jamncy1dwjjgdchyc0geygj2rg"
+    },
+    {
+      "old_url": null,
+      "title": "Car Dealership Marketing: A Practical Guide for Dealerships | Automotive Dealership Marketing Plan Template",
+      "new_slug": "automotive-dealership-marketing-plan-template",
+      "target": "/blog/automotive-dealership-marketing-plan-template",
+      "status": "authored",
+      "item_id": "item_41mdgczxsqveb8bkfcknz1g7b4"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Software: A Buyer Guide for Marketing, Leads, and Appointments",
+      "new_slug": "automotive-dealership-software",
+      "target": "/blog/automotive-dealership-software",
+      "status": "authored",
+      "item_id": "item_tsk3022d695hva4hfxab818cec"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Technology ROI in 2026: How to Measure It",
+      "new_slug": "automotive-dealership-technology-roi-2026",
+      "target": "/blog/automotive-dealership-technology-roi-2026",
+      "status": "authored",
+      "item_id": "item_9jrj50jd14hyt2a2dyp7fjjebc"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership Technology: A Practical Guide to the Modern Stack",
+      "new_slug": "automotive-dealership-technology",
+      "target": "/blog/automotive-dealership-technology",
+      "status": "authored",
+      "item_id": "item_qmqamvqf202cgds96vxdabpnsg"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Digital Marketing Companies",
+      "new_slug": "automotive-digital-marketing-companies",
+      "target": "/blog/automotive-digital-marketing-companies",
+      "status": "authored",
+      "native_id": "7496d47c-1d12-4a48-96a1-6981d965887a",
+      "publisher_item_id": "item_j9qt9fd661t4zm49g5w6ng6e88",
+      "published_at": "2026-12-04T10:35:13.548Z"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Lead Generation: A Dealership Guide",
+      "new_slug": "automotive-lead-generation-dealership-guide",
+      "target": "/blog/automotive-lead-generation-dealership-guide",
+      "status": "authored",
+      "item_id": "item_0t77f780exj69b8n0gk4d2gbdg"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Marketing Agency Evaluation Guide",
+      "new_slug": "automotive-marketing-agency-evaluation",
+      "target": "/blog/automotive-marketing-agency-evaluation",
+      "status": "authored",
+      "item_id": "item_n9ezc0b5aadafjg987jcgyfaa0"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Marketing Agency Pricing: Models, Scope, and Questions to Ask",
+      "new_slug": "automotive-marketing-agency-pricing",
+      "target": "/blog/automotive-marketing-agency-pricing",
+      "status": "authored",
+      "item_id": "item_7qp6xmb2706s898yrw12k3xa90"
+    },
+    {
+      "old_url": null,
+      "title": "Automotive Dealership BDC: The Complete Guide",
+      "new_slug": "bdc-operations-automotive-dealerships",
+      "target": "/blog/bdc-operations-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_5r4bg8jdcfsz7hsra0ckqyy46w"
+    },
+    {
+      "old_url": null,
+      "title": "Best Automotive Website Providers for Car Dealerships: What to Compare",
+      "new_slug": "best-automotive-website-providers-for-car-dealerships",
+      "target": "/blog/best-automotive-website-providers-for-car-dealerships",
+      "status": "authored",
+      "item_id": "item_xb65e15shb5fzsdh36kj3h3mgw"
+    },
+    {
+      "old_url": null,
+      "title": "Best Car Dealer PPC: What Dealerships Should Evaluate Before Hiring a Partner",
+      "new_slug": "best-car-dealer-ppc",
+      "target": "/blog/best-car-dealer-ppc",
+      "status": "authored",
+      "item_id": "item_tmsr184jyn0x554fryy4sapmmg"
+    },
+    {
+      "old_url": null,
+      "title": "Best Lead Generation Tools for Small Businesses Compared",
+      "new_slug": "best-lead-generation-tools-for-small-businesses",
+      "target": "/blog/best-lead-generation-tools-for-small-businesses",
+      "status": "authored",
+      "item_id": "item_6vr648qv6932948g29s4p97370"
+    },
+    {
+      "old_url": null,
+      "title": "Car Dealer Lead Source Comparison: Measure More Than Lead Volume",
+      "new_slug": "car-dealer-lead-source-comparison",
+      "target": "/blog/car-dealer-lead-source-comparison",
+      "status": "authored",
+      "item_id": "item_hj80p321p8q7vp94nzz00s20j8"
+    },
+    {
+      "old_url": null,
+      "title": "Car Dealership Advertising Budget Calculator: Plan From Goals",
+      "new_slug": "car-dealership-advertising-budget-calculator",
+      "target": "/blog/car-dealership-advertising-budget-calculator",
+      "status": "authored",
+      "item_id": "item_awswc5gz9sc363gzbka94nyzw8"
+    },
+    {
+      "old_url": null,
+      "title": "Car Dealership Lead Cost Calculator: Formulas and Channel Comparisons",
+      "new_slug": "car-dealership-lead-cost-calculator",
+      "target": "/blog/car-dealership-lead-cost-calculator",
+      "status": "authored",
+      "item_id": "item_gv99wgq2tc65hczwnghwcsjc10"
+    },
+    {
+      "old_url": null,
+      "title": "What Questions Should a Dealership Ask a Marketing Agency?",
+      "new_slug": "car-dealership-marketing-agency",
+      "target": "/blog/car-dealership-marketing-agency",
+      "status": "authored",
+      "item_id": "item_8hjz9gvt07aj8zdef31nkvw5v0"
+    },
+    {
+      "old_url": null,
+      "title": "Digital Marketing For Car Dealerships: A Practical Guide for Dealerships",
+      "new_slug": "car-dealership-marketing-calendar",
+      "target": "/blog/car-dealership-marketing-calendar",
+      "status": "authored",
+      "item_id": "item_6zdnhxry6q05r7j2b1hjnmsvyw"
+    },
+    {
+      "old_url": null,
+      "title": "Marketing For Car Dealerships: A Practical Guide for Dealerships",
+      "new_slug": "car-dealership-marketing-vendor-comparison",
+      "target": "/blog/car-dealership-marketing-vendor-comparison",
+      "status": "authored",
+      "item_id": "item_1q0rj0j8ch2fv2g0e64p4m9080"
+    },
+    {
+      "old_url": null,
+      "title": "Dealer Group Marketing Strategy for Consistent Growth",
+      "new_slug": "dealer-group-marketing-strategy",
+      "target": "/blog/dealer-group-marketing-strategy",
+      "status": "authored",
+      "item_id": "item_t27s9yhvcz0rz6ds2cz0t6k2pg"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Appointment Confirmation Process: A Practical Guide",
+      "new_slug": "dealership-appointment-confirmation-process",
+      "target": "/blog/dealership-appointment-confirmation-process",
+      "status": "authored",
+      "item_id": "item_pyh6hzeq82prm2znjt0ax32ztw"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Appointment Conversion Calculator: Measure Funnel Performance",
+      "new_slug": "dealership-appointment-conversion-calculator",
+      "target": "/blog/dealership-appointment-conversion-calculator",
+      "status": "authored",
+      "item_id": "item_01kbb7p4x2w5c9m3n8r6t0v4g0"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Lead Follow-Up Scripts: A Framework for Better Conversations",
+      "new_slug": "dealership-lead-follow-up-scripts",
+      "target": "/blog/dealership-lead-follow-up-scripts",
+      "status": "authored",
+      "item_id": "item_n2a0z2da0pzvzdbpm3ecne37tg"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Lead Quality Scoring: A Practical Framework",
+      "new_slug": "dealership-lead-quality-scoring",
+      "target": "/blog/dealership-lead-quality-scoring",
+      "status": "authored",
+      "item_id": "item_v238923q5c3rv81ynf6zt69dh4"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Lead Response Monitoring: Metrics That Matter",
+      "new_slug": "dealership-lead-response-monitoring",
+      "target": "/blog/dealership-lead-response-monitoring",
+      "status": "authored",
+      "item_id": "item_xxfdrzjz2r53yh9zee85q1n7wg"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Marketing ROI Calculator: From Spend to Sold Units",
+      "new_slug": "dealership-marketing-roi-calculator",
+      "target": "/blog/dealership-marketing-roi-calculator",
+      "status": "authored",
+      "item_id": "item_x0xaa9ezhxmdmsr044ne9vc2q8"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Messenger Lead Engagement for Car Dealers",
+      "new_slug": "dealership-messenger-lead-engagement",
+      "target": "/blog/dealership-messenger-lead-engagement",
+      "status": "authored",
+      "item_id": "item_cpgmkys7wgnzj7vqjx4w4htj5g"
+    },
+    {
+      "old_url": null,
+      "title": "Dealership Messenger Lead Workflow",
+      "new_slug": "dealership-messenger-lead-workflow",
+      "target": "/blog/dealership-messenger-lead-workflow",
+      "status": "authored",
+      "item_id": "item_wv60k9g0f71wqqp3zagcjetpfm"
+    },
+    {
+      "old_url": null,
+      "title": "Facebook Advertising for Car Dealerships",
+      "new_slug": "facebook-advertising-for-car-dealerships",
+      "target": "/blog/facebook-advertising-for-car-dealerships",
+      "status": "authored",
+      "item_id": "item_nrpapazd5hfg81rqtn5vrg0yw8"
+    },
+    {
+      "old_url": null,
+      "title": "Car Dealership Digital Marketing: A Practical Guide for Dealerships | Franchise Dealership Marketing Plan",
+      "new_slug": "franchise-dealership-marketing-plan",
+      "target": "/blog/franchise-dealership-marketing-plan",
+      "status": "authored",
+      "item_id": "item_dpdp19qxpygz76yn0hh5k13pt0"
+    },
+    {
+      "old_url": null,
+      "title": "Google Ads vs. Facebook Ads for Car Dealerships: Which Fits Your Goals?",
+      "new_slug": "google-ads-vs-facebook-ads-for-car-dealerships",
+      "target": "/blog/google-ads-vs-facebook-ads-for-car-dealerships",
+      "status": "authored",
+      "item_id": "item_x10adcxkm9xdd1s0ryer9k6xk4"
+    },
+    {
+      "old_url": null,
+      "title": "How Auto Dealerships Can Use AI to Improve Email Marketing",
+      "new_slug": "how-do-auto-dealerships-use-ai-to-boost-email-marketing",
+      "target": "/blog/how-do-auto-dealerships-use-ai-to-boost-email-marketing",
+      "status": "authored",
+      "item_id": "item_tb7kq93y6ks6v0ja1mb0z78e04"
+    },
+    {
+      "old_url": null,
+      "title": "How to Evaluate a BDC Agency: What Dealerships Should Look For",
+      "new_slug": "how-to-evaluate-a-bdc-agency-for-dealerships",
+      "target": "/blog/how-to-evaluate-a-bdc-agency-for-dealerships",
+      "status": "authored",
+      "item_id": "item_hqmh43f87skkarvv781mgn3jh4"
+    },
+    {
+      "old_url": null,
+      "title": "How to Use Customer Data to Improve Dealership Marketing ROI",
+      "new_slug": "how-to-use-customer-data-to-improve-dealership-marketing-roi",
+      "target": "/blog/how-to-use-customer-data-to-improve-dealership-marketing-roi",
+      "status": "authored",
+      "item_id": "item_a7an42r5w4fzqp38jwqh432ky8"
+    },
+    {
+      "old_url": null,
+      "title": "Lead Generation for Car Dealers: A Practical Framework",
+      "new_slug": "lead-generation-for-car-dealers",
+      "target": "/blog/lead-generation-for-car-dealers",
+      "status": "authored",
+      "item_id": "item_km2vw9gty0d87mepdx549appjm"
+    },
+    {
+      "old_url": null,
+      "title": "What Should a Dealership Lead Response Workflow Include?",
+      "new_slug": "lead-response-optimization-automotive-dealerships",
+      "target": "/blog/lead-response-optimization-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_zq7yvkfmx7wd9cmpk88wh9kepc"
+    },
+    {
+      "old_url": null,
+      "title": "Messenger vs. Email for Car Dealership Leads: Which Converts Better?",
+      "new_slug": "messenger-vs-email-for-car-dealership-leads",
+      "target": "/blog/messenger-vs-email-for-car-dealership-leads",
+      "status": "authored",
+      "item_id": "item_q1m7ze71stp3hjkt5dbcp616q0"
+    },
+    {
+      "old_url": null,
+      "title": "Meta Advertising for Automotive Dealerships",
+      "new_slug": "meta-advertising-for-automotive-dealerships",
+      "target": "/blog/meta-advertising-for-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_pvx8f5ve631qd8hvg6jtj0vrpw"
+    },
+    {
+      "old_url": null,
+      "title": "Paid Social Advertising ROI for Automotive Dealerships",
+      "new_slug": "paid-social-advertising-roi-automotive-dealerships",
+      "target": "/blog/paid-social-advertising-roi-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_4m7q2p8v6z1c9x3k5r0t8n2w6c"
+    },
+    {
+      "old_url": null,
+      "title": "What Happens When Dealerships Respond to Leads Too Slowly? Slow Lead Response Consequences for Dealerships",
+      "new_slug": "slow-lead-response-consequences-for-dealerships",
+      "target": "/blog/slow-lead-response-consequences-for-dealerships",
+      "status": "authored",
+      "item_id": "item_qk2q1s817qm9bvjpwcgxjgxb38"
+    },
+    {
+      "old_url": null,
+      "title": "Speed to Lead and Messenger Advertising for Automotive Dealerships",
+      "new_slug": "speed-to-lead-messenger-advertising-automotive-dealerships",
+      "target": "/blog/speed-to-lead-messenger-advertising-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_cbv9ee4p52216t1spqmyefnmk8"
+    },
+    {
+      "old_url": null,
+      "title": "Text Message Marketing For Car Dealerships: A Practical Guide for Dealerships",
+      "new_slug": "text-message-marketing-for-car-dealerships",
+      "target": "/blog/text-message-marketing-for-car-dealerships",
+      "status": "authored",
+      "item_id": "item_kd5f2qzw2bmjw6rg7p6vh8erg8"
+    },
+    {
+      "old_url": null,
+      "title": "Used Car Dealership Marketing: A Practical Guide to More Qualified Opportunities",
+      "new_slug": "used-car-dealership-marketing",
+      "target": "/blog/used-car-dealership-marketing",
+      "status": "authored",
+      "item_id": "item_69p00at8bm26s9sqesakamjmv4"
+    },
+    {
+      "old_url": null,
+      "title": "Why Speed to Lead Matters for Dealerships",
+      "new_slug": "welcome",
+      "target": "/blog/welcome",
+      "status": "authored",
+      "item_id": "item_3f66kq8v6wv27aydgwm40e56xg"
+    },
+    {
+      "old_url": null,
+      "title": "What Is a BDC for Automotive Dealerships? Guide",
+      "new_slug": "what-is-a-bdc-for-automotive-dealerships",
+      "target": "/blog/what-is-a-bdc-for-automotive-dealerships",
+      "status": "authored",
+      "item_id": "item_qn1pywkrpc8v68vqdecwxrxb30"
+    },
+    {
+      "old_url": null,
+      "title": "What Is a Digital Marketing Agency? Buyer Guide",
+      "new_slug": "what-is-a-digital-marketing-agency",
+      "target": "/blog/what-is-a-digital-marketing-agency",
+      "status": "authored",
+      "item_id": "item_fr1m23cb4sqa0hz1jg094wqj0w"
+    },
+    {
+      "old_url": null,
+      "title": "What Is a Good ROI for Dealership Marketing Spend?",
+      "new_slug": "what-is-a-good-roi-for-marketing-spend",
+      "target": "/blog/what-is-a-good-roi-for-marketing-spend",
+      "status": "authored",
+      "item_id": "item_wnhe95m3cf1d82vrgy6pn88hyr"
+    },
+    {
+      "old_url": null,
+      "title": "What Is Lead Generation? A Dealership Guide",
+      "new_slug": "what-is-lead-generation",
+      "target": "/blog/what-is-lead-generation",
+      "status": "authored",
+      "item_id": "item_tcf0k6qwxfaba61cvc5nywcbrr"
+    },
+    {
+      "old_url": null,
+      "title": "Why Are My Dealership Ads Not Generating Leads?",
+      "new_slug": "why-are-my-dealership-ads-not-generating-leads",
+      "target": "/blog/why-are-my-dealership-ads-not-generating-leads",
+      "status": "authored",
+      "item_id": "item_mv1hbdyqztet4cntv6sxvmrj3c"
+    }
+  ]
+}

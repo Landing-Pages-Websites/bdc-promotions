@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { siteConfig } from "@/site.config";
-import { verifyTurnstileToken } from "@/lib/turnstile";
+import { verifyCaptchaToken } from "@/lib/captcha/verify";
+import { readCaptchaToken } from "@/lib/leadValidation";
 import { issueUploadCapability } from "@/lib/uploadCapability";
 import {
   MAX_UPLOAD_FILES,
@@ -117,8 +118,18 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
   // This consumes a token of its own, obtained for signing. The submission keeps
   // its original token untouched, so a failure anywhere in here costs the
   // attachments and never the enquiry.
-  const challenge = await verifyTurnstileToken(
-    (body as { turnstileToken?: unknown }).turnstileToken,
+  // A DISTINCT action from the submission's, so a token minted to sign uploads
+  // cannot be replayed as the submission's own challenge, or vice versa.
+  //
+  // Enforced on the reCAPTCHA path only: the assessment reports the action a
+  // token was minted for and the verifier compares it. Turnstile's siteverify
+  // call takes no action and never has, so on a Turnstile site the two tokens
+  // remain interchangeable — unchanged from before this route was made
+  // provider-neutral, but do not read the distinct actions here as a guarantee
+  // that holds everywhere.
+  const challenge = await verifyCaptchaToken(
+    readCaptchaToken(body as Record<string, unknown>),
+    "lead_upload",
     clientIp(request),
   );
   if (!challenge.ok) {

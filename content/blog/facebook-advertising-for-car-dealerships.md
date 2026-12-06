@@ -1,5 +1,5 @@
 ---
-id: item_7m4q9x2v6c1k8z3r5t0p7w2n9d
+id: item_nrpapazd5hfg81rqtn5vrg0yw8
 title: Facebook Advertising for Car Dealerships
 slug: facebook-advertising-for-car-dealerships
 description: Facebook advertising for car dealerships: use Meta ads, inventory campaigns, lead forms, and Messenger to create better conversations and appointments.

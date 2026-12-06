@@ -9,21 +9,37 @@ import { createHash, createHmac, timingSafeEqual } from "node:crypto";
  * attaching their own file to their own lead — but "the file this submission
  * uploaded" is the property worth enforcing, not "a file this customer owns".
  *
- * The binding uses the submission's own Turnstile token as the nonce. That token
- * is single-use at Cloudflare, so a capability cannot be presented twice: a
- * replay must re-present a consumed token and the submission is refused before
- * the capability is even considered. No durable store is needed, which matters
- * because this code ships to every customer site and none of them have one.
+ * The binding uses the submission's own challenge token as the nonce. That token
+ * is single-use under both providers, so a capability cannot be presented twice:
+ * a replay must re-present a consumed token and the submission is refused before
+ * the capability is even considered. (Cloudflare consumes it at siteverify;
+ * reCAPTCHA returns `invalidReason: "DUPE"` on a second assessment — verified
+ * against the live API, so this is a property of both, not an assumption
+ * inherited from Turnstile.) No durable store is needed, which matters because
+ * this code ships to every customer site and none of them have one.
  *
  * Only the token's HASH is ever transported or stored, so the signing step never
  * sees the token the submission depends on.
  */
 const CAPABILITY_VERSION = "v1";
 
+/**
+ * Server-only signing secret.
+ *
+ * `LEAD_UPLOAD_SIGNING_SECRET` is the provider-neutral value the provisioner
+ * mints per site. The Turnstile secret remains a fallback so existing sites,
+ * which have no such value, keep behaving exactly as before.
+ *
+ * This fallback is not cosmetic. reCAPTCHA Enterprise authenticates assessments
+ * at the PROJECT level, so a reCAPTCHA site has no `TURNSTILE_SECRET_KEY` at
+ * all. Without a dedicated secret, `signingKey()` would return null there,
+ * `issueUploadCapability` would return null, and every lead attachment would be
+ * dropped silently while the lead itself still sent — a failure designed to be
+ * quiet, on a path nothing else checks.
+ */
 function signingKey(): string | null {
-  // Server-only, and already required for either route to function, so a
-  // capability can never be minted where it could not also be checked.
   const secret =
+    process.env.LEAD_UPLOAD_SIGNING_SECRET?.trim() ||
     process.env.TURNSTILE_SECRET_KEY?.trim() ||
     process.env.TURNSTILE_SECRET?.trim() ||
     "";
@@ -31,8 +47,8 @@ function signingKey(): string | null {
 }
 
 /** The value that binds a capability to one submission's challenge. */
-export function submissionBinding(turnstileToken: string): string {
-  return createHash("sha256").update(turnstileToken).digest("hex");
+export function submissionBinding(captchaToken: string): string {
+  return createHash("sha256").update(captchaToken).digest("hex");
 }
 
 function payload(keys: readonly string[], binding: string): string {
@@ -47,7 +63,7 @@ function sign(value: string, key: string): string {
 }
 
 /**
- * A capability for `keys`, usable only by the submission whose Turnstile token
+ * A capability for `keys`, usable only by the submission whose challenge token
  * hashes to `binding`.
  *
  * Returns null without a signing key, so a misconfigured site cannot mint an
@@ -79,11 +95,11 @@ export function uploadCapabilityAuthorizes(
   capability: unknown,
   signedKeys: readonly string[],
   declaredKeys: readonly string[],
-  turnstileToken: unknown,
+  captchaToken: unknown,
 ): boolean {
   const key = signingKey();
   if (key === null) return false;
-  if (typeof turnstileToken !== "string" || turnstileToken.length === 0) {
+  if (typeof captchaToken !== "string" || captchaToken.length === 0) {
     return false;
   }
   if (
@@ -105,7 +121,7 @@ export function uploadCapabilityAuthorizes(
   if (!declaredKeys.every((declared) => authorized.has(declared))) return false;
 
   const expected = sign(
-    payload(signedKeys, submissionBinding(turnstileToken)),
+    payload(signedKeys, submissionBinding(captchaToken)),
     key,
   );
   const expectedBytes = Buffer.from(expected);

@@ -1,9 +1,10 @@
 ---
-id: item_j9qt9fd661t4zm49g5w6ng6e88
+id: 7496d47c-1d12-4a48-96a1-6981d965887a
+publisher_item_id: item_j9qt9fd661t4zm49g5w6ng6e88
 title: Automotive Digital Marketing Companies
 slug: automotive-digital-marketing-companies
 description: How to choose automotive digital marketing companies by store type, who approves the work, how local the offer stays, and what gets measured.
-date: 2026-12-04
+date: 2026-12-04T10:35:13.548Z
 image: https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/9951b3b9-96d6-4185-a938-f509cd50ae67/automotive-digital-marketing-companies-682114.webp
 imageAlt: A dealership manager reviews a printed offer sheet alone on a single-store car lot at sunset.
 author: Justin Specht

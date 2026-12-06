@@ -1,5 +1,5 @@
 ---
-id: item_1DP29AFYN4Q9KHR6W7N1J8JTGJ
+id: item_km2vw9gty0d87mepdx549appjm
 title: 'Lead Generation for Car Dealers: A Practical Framework'
 metaTitle: 'Lead Generation for Car Dealers: Practical Framework'
 metaDescription: 'Lead generation for car dealers starts with a practical framework. Book a consultation to map your campaign and response path.'

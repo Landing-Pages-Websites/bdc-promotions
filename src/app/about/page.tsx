@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { ReactElement } from "react";
 
 import { JsonLd } from "@/components/schema/JsonLd";
-import { absoluteUrl, buildMetadata } from "@/lib/seo";
+import { buildMetadata } from "@/lib/seo";
 import { InteriorChapter, InteriorLinks, InteriorPage } from "@/components/signal-lane/InteriorPage";
 import shared from "@/components/signal-lane/interior-page.module.css";
 import homeContent from "@/content/pages/home.json";
@@ -16,7 +16,6 @@ const pageDescription =
 const organizationId = "https://bdcpromotions.com/#organization";
 const aboutPageUrl = "https://bdcpromotions.com/about/";
 const aboutPageId = "https://bdcpromotions.com/about/#about";
-const publicPhone = "352-207-1074";
 
 export const metadata: Metadata = {
   ...buildMetadata({
@@ -42,17 +41,6 @@ const aboutSchema = {
       name: "About BDC Promotions",
       description: pageDescription,
       mainEntity: { "@id": organizationId },
-    },
-    {
-      "@type": "Organization",
-      "@id": organizationId,
-      name: "BDC Promotions",
-      legalName: "BDC Promotions, Inc.",
-      description:
-        "Automotive marketing services designed to help dealerships generate more conversations, more appointments, and more sales opportunities.",
-      url: absoluteUrl("/"),
-      telephone: publicPhone,
-      sameAs: ["https://www.linkedin.com/company/bdcpromotions"],
     },
   ],
 };

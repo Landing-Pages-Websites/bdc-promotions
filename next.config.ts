@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { configuredVerificationRoute } from "./src/lib/captcha/provider";
 import { megaArticleImageRemotePatterns } from "./src/lib/blog-images";
 import { redirectMap } from "./src/lib/redirects";
 import { withMegaPreview } from "./src/mega-preview/preview_config.mjs";
@@ -12,6 +13,10 @@ const POSTHOG_ASSETS_HOST = POSTHOG_HOST.replace(
 );
 
 const nextConfig: NextConfig = {
+  env: {
+    // Inline only the route kind; server-only bypass constants stay out of the browser.
+    NEXT_PUBLIC_CAPTCHA_ROUTE: configuredVerificationRoute().kind,
+  },
   // Pin the workspace root: stray lockfiles in parent directories otherwise
   // make Next.js guess wrong.
   turbopack: {

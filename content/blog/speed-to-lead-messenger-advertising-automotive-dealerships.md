@@ -1,5 +1,5 @@
 ---
-id: item_3t5xrcj1g3deaqapxm2h7r8yr
+id: item_cbv9ee4p52216t1spqmyefnmk8
 title: Speed to Lead and Messenger Advertising for Automotive Dealerships
 slug: speed-to-lead-messenger-advertising-automotive-dealerships
 description: Learn how automotive dealerships combine speed to lead, Messenger advertising, and appointment workflows to turn online shoppers into showroom opportunities.

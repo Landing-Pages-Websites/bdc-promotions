@@ -1,5 +1,5 @@
 ---
-id: item_n248t67dr4esa4c3m9wqc0cefz
+id: item_qmqamvqf202cgds96vxdabpnsg
 title: Automotive Dealership Technology: A Practical Guide to the Modern Stack
 slug: automotive-dealership-technology
 description: Explore dealership technology categories, map shopper journeys, and evaluate tools with practical steps for clearer handoffs and shopper conversations.

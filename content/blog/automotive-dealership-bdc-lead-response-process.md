@@ -1,5 +1,5 @@
 ---
-id: item_g11rx6039ewwftrz2sk8mjn4ph
+id: item_61x0naaf67qtakkj4c1a24znxm
 title: Automotive Dealership BDC: Build a Faster Lead Response Process
 metaTitle: Automotive Dealership BDC: Faster Lead Response Process
 description: Learn what an automotive dealership BDC does and how to build a faster lead response workflow with clear responsibilities, KPIs, handoffs, and vendor checks.

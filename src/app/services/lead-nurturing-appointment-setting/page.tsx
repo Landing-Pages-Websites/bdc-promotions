@@ -17,12 +17,6 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://bdcpromotions.com/#organization",
-      name: "BDC Promotions",
-      url: "https://bdcpromotions.com/",
-    },
-    {
       "@type": "Service",
       "@id": "https://bdcpromotions.com/services/lead-nurturing-appointment-setting#service",
       url: "https://bdcpromotions.com/services/lead-nurturing-appointment-setting",

@@ -1,5 +1,5 @@
 ---
-id: item_hpwf815ky104se1xr5qpz0ps63
+id: item_gjmw1ey6d90mfthj2mzadqrgz0
 title: Automotive Dealership Customer Retention Guide
 metaTitle: Automotive Dealership Customer Retention | BDC
 description: Automotive dealership customer retention: practical follow-up, clean CRM records, clear handoffs, and useful service communication for customers.
