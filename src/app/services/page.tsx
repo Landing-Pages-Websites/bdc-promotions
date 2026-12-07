@@ -30,10 +30,12 @@ const logo = "/images/services/bdc-logo-2026.png";
 const phone = "(352) 207-1074";
 const phoneHref = "tel:+13522071074";
 const overview =
+  "BDC Promotions combines automotive ad creative, campaign optimization, BDC follow-up, and lead nurturing support to create more qualified sales opportunities.";
+const metadataDescription =
   "BDC Promotions combines automotive ad creative, campaign optimization, BDC follow-up, and AI-supported nurturing to create more qualified sales opportunities.";
 const pageMetadata = buildMetadata({
   title: "Automotive Marketing Services",
-  description: overview,
+  description: metadataDescription,
   path: "/services",
   ogImagePath: logo,
 });
