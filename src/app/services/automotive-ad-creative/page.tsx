@@ -8,8 +8,8 @@ import styles from "@/components/signal-lane/service-page.module.css";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Automotive Ad Creative for Car Dealerships",
-  description: "Explore static, event, inventory and video ad creative for dealerships, with automotive consultation, creation, editing and ad optimization.",
+  title: "Automotive Creative Services for Dealers | BDC Promotions",
+  description: "Get dealership ad creative for Meta campaigns, inventory promotions and video assets from BDC Promotions. Request a strategy conversation.",
   path: "/services/automotive-ad-creative",
 });
 
