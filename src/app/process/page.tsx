@@ -30,7 +30,7 @@ export default function ProcessPage() {
         </li>
         <li id="engage-shoppers">
           <div><h3>Engage Shoppers</h3><p>We help create real conversations with shoppers and guide them toward the next step.</p></div>
-          <div><p>Messenger lead response, BDC staff and AI-supported nurturing help continue the conversation. The service mix determines where follow-up support fits.</p><Link className={shared.textLink} href="/services/lead-nurturing-appointment-setting">Explore lead nurturing<span aria-hidden="true">→</span></Link></div>
+          <div><p>Messenger lead response, BDC staff and lead nurturing support help continue the conversation. The service mix determines where follow-up support fits.</p><Link className={shared.textLink} href="/services/lead-nurturing-appointment-setting">Explore lead nurturing<span aria-hidden="true">→</span></Link></div>
         </li>
         <li id="drive-appointments">
           <div><h3>Drive Appointments</h3><p>The goal is simple: more qualified opportunities and more showroom visits for your team.</p></div>
