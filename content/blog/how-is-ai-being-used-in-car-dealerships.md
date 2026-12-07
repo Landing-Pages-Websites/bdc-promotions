@@ -1,5 +1,5 @@
 ---
-id: ebbbf9c4-0868-456b-ab4f-a5b59f23da16
+item_7qdd4yjzkx0kk8akm2f228f6r0
 title: How Is AI Being Used in Car Dealerships?
 slug: how-is-ai-being-used-in-car-dealerships
 description: See how dealerships apply AI to shopper questions, inventory, marketing, and reporting, plus practical steps to test tools and protect customer trust.
