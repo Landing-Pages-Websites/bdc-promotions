@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactElement } from "react";
 
 import { JsonLd } from "@/components/schema/JsonLd";
+import { buildBreadcrumbSchema } from "@/components/schema/builders";
 import { Chapter, Plate, RelatedLinks, ServicePage } from "@/components/signal-lane/ServicePage";
 import styles from "@/components/signal-lane/service-page.module.css";
 import { buildMetadata } from "@/lib/seo";
@@ -78,10 +79,20 @@ const serviceSchema = {
   ],
 };
 
+const breadcrumbSchema = buildBreadcrumbSchema(
+  [
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "Automotive ad creative", path: "/services/automotive-ad-creative" },
+  ],
+  "/services/automotive-ad-creative#breadcrumb",
+);
+
 export default function AutomotiveAdCreativePage(): ReactElement {
   return (
     <>
       <JsonLd data={serviceSchema} />
+      <JsonLd data={breadcrumbSchema} />
       <ServicePage
       visual={<Plate file="work-luxury-campaign" width={1122} height={1402} alt="Historical luxury automotive campaign artwork with a dealership and three vehicles" max={400} eager />}
       title="Automotive ad creative that starts the conversation"
