@@ -81,9 +81,11 @@ const serviceSchema = {
 
 const breadcrumbSchema = buildBreadcrumbSchema(
   [
-    { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
-    { name: "Automotive ad creative", path: "/services/automotive-ad-creative" },
+    {
+      name: "Automotive ad creative that starts the conversation",
+      path: "/services/automotive-ad-creative",
+    },
   ],
   "/services/automotive-ad-creative#breadcrumb",
 );
