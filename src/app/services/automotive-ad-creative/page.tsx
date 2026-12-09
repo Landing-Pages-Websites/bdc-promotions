@@ -160,7 +160,7 @@ export default function AutomotiveAdCreativePage(): ReactElement {
           </div>
           <div className={styles.stack}>
             <h3>Optimization in context</h3>
-            <p>Ad optimization connects the creative to the campaign where it is used. Use the campaign objective, audience and response to guide future creative decisions and revisions.</p>
+            <p>Ad optimization connects the creative to the campaign where it is used. Use the campaign objective, audience and response to guide future creative decisions and revisions. <Link className={styles.inlineLink} href="/services/dealership-lead-quality-scoring-2">See how dealership lead quality scoring connects campaign creative with better follow-up.</Link></p>
             <h3>Handoff to shopper follow-up</h3>
             <p>When a shopper responds, the next step belongs to your dealership’s lead-management process. If you also need support continuing the conversation and moving toward an appointment, explore <Link className={styles.inlineLink} href="/services/lead-nurturing-appointment-setting">lead nurturing and appointment setting</Link>.</p>
           </div>
