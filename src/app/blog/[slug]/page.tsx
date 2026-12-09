@@ -40,7 +40,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPublishedPost(slug);
   if (!post) return {};
-  return buildMetadata({
+  const metadata = buildMetadata({
     title: post.metaTitle || post.title,
     description: post.metaDescription || post.description || post.title,
     socialTitle: post.title,
@@ -48,6 +48,13 @@ export async function generateMetadata({
     path: `/blog/${post.slug}`,
     ogImagePath: post.image ?? undefined,
   });
+  // The root metadata template appends the brand to string titles. The SEO
+  // title stored for this post is already the complete approved title, so make
+  // it absolute rather than rendering a second, sitewide suffix.
+  return {
+    ...metadata,
+    title: { absolute: post.metaTitle || post.title },
+  };
 }
 
 export default async function BlogArticlePage({
