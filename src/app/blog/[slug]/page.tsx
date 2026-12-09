@@ -51,10 +51,12 @@ export async function generateMetadata({
   // The root metadata template appends the brand to string titles. The SEO
   // title stored for this post is already the complete approved title, so make
   // it absolute rather than rendering a second, sitewide suffix.
-  return {
-    ...metadata,
-    title: { absolute: post.metaTitle || post.title },
-  };
+  return post.slug === "google-ads-vs-facebook-ads-for-car-dealerships"
+    ? {
+        ...metadata,
+        title: { absolute: post.metaTitle || post.title },
+      }
+    : metadata;
 }
 
 export default async function BlogArticlePage({
