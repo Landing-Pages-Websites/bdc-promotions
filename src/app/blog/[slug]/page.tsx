@@ -40,7 +40,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPublishedPost(slug);
   if (!post) return {};
-  return buildMetadata({
+  const metadata = buildMetadata({
     title: post.metaTitle || post.title,
     description: post.metaDescription || post.description || post.title,
     socialTitle: post.title,
@@ -48,6 +48,12 @@ export async function generateMetadata({
     path: `/blog/${post.slug}`,
     ogImagePath: post.image ?? undefined,
   });
+  // This approved title is already complete and must not inherit the site-wide
+  // brand suffix, which would push it back over the requested length.
+  if (post.slug === "google-ads-vs-facebook-ads-for-car-dealerships") {
+    return { ...metadata, title: { absolute: post.metaTitle || post.title } };
+  }
+  return metadata;
 }
 
 export default async function BlogArticlePage({
